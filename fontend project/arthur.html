@@ -1,0 +1,357 @@
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+		<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+		<style>
+		.arthur{
+					background-image:url("arthur.jpg");
+					width:100%;
+					height:400px;
+					background-size:cover;
+					position:relative;
+					background-repeat:no-repeat;
+				}
+		.arthur:hover{
+					background-image:url("arthur5.jpg");
+					width:100%;
+					height:400px;
+					background-size:cover;
+					position:relative;
+					background-repeat:no-repeat;
+					}
+		.hero-text{
+					font-family:Times New Roman;
+					position:absolute;
+					top:50px;
+					left:20%;
+					color:white;
+					transition:2s;
+				}
+				
+	
+		.t      {
+					position:absolute;
+					top:51px;
+					left:24%;
+ 					color:yellow;
+ 				}
+		.zoom-in-zoom-out{
+						animation: sh 3s ease 1;
+						 
+				    }
+					@keyframes sh {
+					0% {
+							transition-delay:2s;
+							transform: skewy(180deg); 
+ 						}
+					 
+			  
+					}
+		     .te{
+					position:absolute;
+					top:45%;
+					bottom:49%;
+					color:#C4F69D;
+					text-align:center;
+					overflow: auto;					
+				}
+			.scal{
+					animation: rotate 2s ease 1;
+				}
+			@keyframes rotate{
+					0%,50%{
+						color:red;
+						transform:	translate(50px,150px);
+						}
+						50%{
+						 color:red;
+						 transform:width 2s,height 2s;
+						 }
+					}
+			.indexs{
+					font-weight:bold;
+				}
+			img:hover{
+					  
+					 animation-name: example;
+					 animation-duration:4s;
+					  
+ 					}
+			@keyframes example {
+							  0%   { left:0px; top:0px;}
+							  25%  { left:200px; top:0px;}
+							  50%  {  left:200px; top:200px;}
+							  75%  {  left:0px; top:200px;}
+							  100% { left:0px; top:0px;}
+					}
+				.book-shadow{
+			          filter:drop-shadow(8px 9px 12px black);
+					  }
+				.novels{
+						text-align:center;
+						font-family:Castellar;
+						font-weight:bold;
+						color:green;
+					}
+			.novels:hover{
+						font-family:Castellar;
+						font-weight:bold;
+						color:red;
+						animation:zoom 2s ease infinite;
+					}
+				@keyframes zoom{
+						0%{
+						 transform:scaley(12);
+						 }
+						 }
+				}
+			.bgimg{
+			 
+					 position:absolute;
+					 top:60px;
+					 left:50%;
+					z-index:-1;
+					 
+					 
+				}
+			p:hover{
+					 
+					font-weight:bold;
+				} 
+			.book-ani{
+						<!--filter:drop-shadow(7px 20px 32px #82E2F5 );-->
+						animation:mymove 1s infinite;
+						}
+			@keyframes mymove{
+			 from{
+			      left:20px;
+				  }
+				to{
+					left:200px;
+					}
+					}
+		.shadow-contai:hover{
+					filter:drop-shadow(7px 20px 32px #82E2F5 );
+				}
+		</style>
+		 
+	</head>
+	 
+	<body>
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 arthur responsive img-fluid rounded"id="myimage"></div>
+				<div class="hero-text">
+					<h1 class="scal">A R T H U R</H1>
+					<h4 class="t zoom-in-zoom-out">C.C L E R K E</h4>
+				</div>
+				<div class="container bg-secondary te">
+					<div class="row pt-2">
+					  <h5 class="col-md-12">Arthur was an English science fiction writer, science writer,
+					  futurist, inventor, undersea explorer, and television series host.</h5>
+					</div>
+					</div>
+				</div>
+			</div>
+			<div class="container">
+			<div class="row">
+					 
+					<div class="col-sm-12"><p style="font-family:Calibriss"><img src="arthur3.png" alt="img of author" class="bgimg img-fluid" height="40%" width="10%">
+							<strong>Clarke </strong>was born in Minehead, Somerset, England,and grew up in nearby Bishops Lydeard.
+							As a boy, he lived on a farm, where he enjoyed stargazing, fossil collecting, and reading American 
+							science fiction pulp magazines. He received his secondary education at Huish school in Taunton. 
+							Some of his early influences included dinosaur cigarette cards, which led to an enthusiasm for fossils
+							starting about 1925. Clarke attributed his interest in science fiction to reading three items: 
+							the November 1928 issue of Amazing Stories in 1929; Last and First Men by Olaf Stapledon in 1930;
+							and The Conquest of Space by David Lasser in 1931. 
+							   In his teens, he joined the Junior Astronomical Association and contributed to Urania, 
+							the society's journal, which was edited in Glasgow by Marion Eadie. At Clarke's request, she added 
+							an "Astronautics" section, which featured a series of articles written by him on spacecraft and space 
+							travel. Clarke also contributed pieces to the "Debates and Discussions Corner", a counterpoint to a Urania 
+							article offering the case against space travel, and also his recollections of the Walt Disney film Fantasia.
+							He moved to London in 1936 and joined the Board of Education as a pensions auditor.[18] 
+							He and some fellow science fiction writers shared a flat in Gray's Inn Road, where he got the nickname
+							"Ego" because of his absorption in subjects that interested him,[19] and later named his office filled
+							with memorabilia as his "ego chamber".<div class="badge " type="button" data-toggle="collapse" data-target="#info">More..</div></p>
+					</div>
+				</div></div>
+				<div class="collapse container bg-warning"id="info">
+			      <div class="row">
+						<div class="col-sm-3 indexs">born </div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">Arthur Charles Clarke
+									16 December 1917
+									Minehead, Somerset, England</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-3 indexs">Dead </div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">19 March 2008 (aged 90)
+										Colombo, Sri Lanka
+										Pen name  Charles Willis
+										E. G. O'Brien</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-3 indexs">Occupation </div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">Writer, inventor, futurist
+										Alma mater	King's College London</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-3 indexs">Education </div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">Northern Arizona University (BS, PhD),University of California, San Diego (MS)</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-3 indexs">Period </div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8 ">1946–2008</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-3 indexs">Genre :</div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">Hard science fiction ,Popular science</div>
+					</div> 
+					<div class="row">
+						<div class="col-sm-3 indexs">Notable works :</div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">Childhood's End 2001: A Space Odyssey Rendezvous with Rama
+								The Fountains of Paradise</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-3 indexs">Spouse :</div>
+						<div class="col-sm-1">:</div>
+						<div class="col-sm-8">Marilyn Mayfield (m. 1953; div. 1964)</div>
+					</div>  
+				</div>  
+				<div class="container shadow-contai bg-light pt-4  ">
+				<h4 class="novels">Sci-Fi Novels</h4>
+					<div class="row">
+						 
+						<div class="col-md-2">
+							<div class="cards">
+								<div class="card-body">
+									<img class="book-ani book-shadow" src="2book1.jpg" alt="book1"height="240px" width="150" data-toggle="collapse"data-target="#demo" >
+								</div>
+							</div>
+						</div>
+						<div class="col-md-10 collapse st pt-3" id="demo">
+							<h2>2001:space odyssey(1986)</h2>
+							 
+
+							<p>This novel, written in conjunction with the film directed by <strong>Stanley Kubrick</strong>, 
+							explores the discovery of a mysterious black monolith on the Moon and humanity's 
+							journey to the outer reaches of the solar system. It's a classic tale of space exploration, 
+							artificial intelligence, and encounters with advanced extraterrestrial life.<p>
+							<a href="https://www.amazon.in/2001-Space-Odyssey/dp/0451457994"><input type="button" class="btn btn-success float:left"value="buy"></a>  
+						</div>	
+					</div>
+					<div class="row">	 
+						<div class="col-md-2">
+							<div class="cards">
+								<div class="card-body">
+									<img class="book-ani book-shadow" src="2book2.jpeg" alt="book2"height="240px" width="150" data-toggle="collapse"data-target="#demo1" >
+								</div>
+							</div>
+						</div>					
+						<div class="col-md-10 collapse st pt-3" id="demo1">
+							<h2>Childhood's End(1953)</h2>
+							 
+
+							<p>TChildhood's End is a 1953 science fiction novel by the British author<strong> Arthur C. Clarke.</strong>
+							The story follows the peaceful alien invasion of Earth by the mysterious Overlords, 
+							whose arrival begins decades of apparent utopia under indirect alien rule, at the cost of
+							human identity and culture.<p>
+							<a href="https://www.amazon.in/Childhoods-End-Arthur-C-Clarke/dp/0345347951"><input type="button" class="btn btn-success"value="buy"></a>
+						</div>	
+					</div>
+					<div class="row">	 
+						<div class="col-md-2">
+							<div class="cards">
+								<div class="card-body">
+									<img class="book-ani book-shadow" src="2book3.jpeg" alt="book3"height="240px" width="150" data-toggle="collapse"data-target="#demo2" >
+								</div>
+							</div>
+						</div>
+						<div class="col-md-10 collapse st pt-3" id="demo2">
+							<h2>Rendezvous with Rama(1973)</h2>
+							 
+
+							<p><strong>Rendezvous with Rama</strong> is a science fiction novel by British writer <strong> Arthur C. Clarke </strong>
+							first published in 1973. Set in the 2130s, the story involves a 50-by-20-kilometre 
+							(31 by 12 mi) cylindrical alien starship that enters the Solar System. The story is 
+							told from the point of view of a group of human explorers who intercept the ship in an 
+							attempt to unlock its mysteries. The novel won both the Hugo[4] and Nebula[5] awards upon
+							its release, and is regarded as one of the cornerstones in Clarke's bibliography. 
+							The concept was later extended with several sequels, written by Clarke and Gentry Lee.<p>
+							<a href="https://www.amazon.in/Rendezvous-Rama-Arthur-C-Clarke/dp/0358380227"><input type="button" class="btn btn-success"value="buy"></a>
+						</div>	
+					</div>
+					<div class="row">
+					<div class="col-md-2">
+							<div class="cards">
+								<div class="card-body">
+									<img class="book-ani book-shadow" src="2book4.jpeg" alt="book4"height="240px" width="150" data-toggle="collapse"data-target="#demo3" >
+								</div>
+							</div>
+						</div>
+						<div class="col-md-10 collapse st pt-3" id="demo3">
+							<h2>The Fountains of Paradise is a (1979)</h2>
+							 
+
+							<p><strong>The Fountains of Paradise is a 1979</strong> science fiction novel by British writer<strong>  Arthur C. Clarke.</strong> 
+							Set in the 22nd century, it describes the construction of a space elevator. This "orbital tower"
+							is a giant structure rising from the ground and linking with a satellite in geostationary orbit 
+							at the height of approximately 36,000 kilometers (approx. 22,300 miles). Such a structure would 
+							be used to raise payloads to orbit without the expense of using rockets. The novel won both the 
+							Hugo[1] and Nebula[2] Awards for Best Novel.<p>
+							<a href="https://www.amazon.in/Fountains-Paradise-Arthur-C-Clarke/dp/1480535591"><input type="button" class="btn btn-success"value="buy"></a>
+						</div>	
+					</div>
+					<div class="row">
+					<div class="col-md-2">
+							<div class="cards">
+								<div class="card-body">
+									<img class="book-ani book-shadow" src="2book5.jpeg" alt="book4"height="240px" width="150" data-toggle="collapse"data-target="#demo4" >
+								</div>
+							</div>
+						</div>
+						<div class="col-md-10 collapse st pt-3" id="demo4">
+							<h2>the city and the stars(1956)</h2>
+							 
+
+							<p><strong>The City and the Stars</strong> is a science fiction novel by British writer Arthur C. Clarke, 
+							published in 1956. This novel is a complete rewrite of his earlier Against the Fall of Night, Clarke's 
+							first novel, which had been published in Startling Stories magazine in 1948 after John W. Campbell, Jr.,
+							editor of Astounding Science-Fiction, had rejected it, according to Clarke.<p>
+							<a href="https://www.amazon.in/City-Stars-Arthur-C-Clarke/dp/0151180237"><input type="button" class="btn btn-success"value="buy"></a>
+						</div>	
+					</div>
+				</div>
+					 
+			
+ 
+						 
+					
+	</body>
+</html>
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+ 
